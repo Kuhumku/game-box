@@ -1,0 +1,31 @@
+<img src="pictures/icon.png" width="96" alt="">
+
+# Game Box / Játékdoboz
+
+Seven classic games in one Android app: Minesweeper, Solitaire, Mahjong, Gem Match, 2048, Sudoku and Word Finder. In English and Hungarian, with no ads, no purchases and no accounts. Your progress stays on your phone.
+
+**[Download the latest version](https://github.com/Kuhumku/game-box/releases/latest)**
+
+<img src="pictures/home.png" width="19%" alt="The home page"> <img src="pictures/campaign.png" width="19%" alt="The Minesweeper campaign"> <img src="pictures/gem-match.png" width="19%" alt="Gem Match"> <img src="pictures/word-finder.png" width="19%" alt="Word Finder"> <img src="pictures/profile.png" width="19%" alt="The profile page">
+
+## Installing
+
+1. On your phone, open the download page above and tap the file ending in `.apk`.
+2. Open it. Android asks whether your browser may install apps: allow it, then go back and tap Install.
+3. Play Protect may warn that it doesn't know the app, because it isn't from the Play Store.
+
+It needs Android 7 or newer on a 64-bit phone. The app tells you when there's a new version and installs it for you, keeping your progress.
+
+The other two files on the download page, `version.json` and `version.json.sig`, are for the app itself: they let it check that an update is genuine.
+
+## Magyarul
+
+Hét klasszikus játék egyetlen androidos alkalmazásban: Aknakereső, Pasziánsz, Mahjong, Gem Match, 2048, Sudoku és Szókereső. Magyarul és angolul, reklám, vásárlás és fiók nélkül. A haladásod a telefonodon marad.
+
+**[A legújabb verzió letöltése](https://github.com/Kuhumku/game-box/releases/latest)**
+
+1. Nyisd meg a telefonodon a fenti letöltési oldalt, és koppints az `.apk` végű fájlra.
+2. Nyisd meg a fájlt. Az Android megkérdezi, hogy a böngésző telepíthet-e alkalmazásokat: engedélyezd, majd lépj vissza, és koppints a Telepítés gombra.
+3. A Play Protect figyelmeztethet, hogy nem ismeri az alkalmazást, mert nem a Play Áruházból való.
+
+Legalább Android 7 és 64 bites telefon kell hozzá. Az alkalmazás szól, ha van új verzió, és a haladásodat megtartva telepíti.
