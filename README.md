@@ -2,11 +2,11 @@
 
 # Game Box / Játékdoboz
 
-Seven classic games in one Android app: Minesweeper, Solitaire, Mahjong, Gem Match, 2048, Sudoku and Word Finder. In English and Hungarian, with no ads, no purchases and no accounts. Your progress stays on your phone.
+Eight casual games in one Android app: Minesweeper, Solitaire, Mahjong, Gem Match, 2048, Sudoku, Word Finder and Arrow Maze. In English and Hungarian, with no ads, no purchases and no accounts. Your progress stays on your phone.
 
 **[Download the latest version](https://github.com/Kuhumku/game-box/releases/latest)**
 
-<img src="pictures/home.png" width="19%" alt="The home page"> <img src="pictures/campaign.png" width="19%" alt="The Minesweeper campaign"> <img src="pictures/gem-match.png" width="19%" alt="Gem Match"> <img src="pictures/word-finder.png" width="19%" alt="Word Finder"> <img src="pictures/profile.png" width="19%" alt="The profile page">
+<img src="pictures/home.png" width="19%" alt="The home page"> <img src="pictures/campaign.png" width="19%" alt="The Minesweeper campaign"> <img src="pictures/gem-match.png" width="19%" alt="Gem Match"> <img src="pictures/word-finder.png" width="19%" alt="Word Finder"> <img src="pictures/arrow-maze.png" width="19%" alt="Arrow Maze">
 
 ## Installing
 
@@ -20,7 +20,7 @@ The other two files on the download page, `version.json` and `version.json.sig`,
 
 ## Magyarul
 
-Hét klasszikus játék egyetlen androidos alkalmazásban: Aknakereső, Pasziánsz, Mahjong, Gem Match, 2048, Sudoku és Szókereső. Magyarul és angolul, reklám, vásárlás és fiók nélkül. A haladásod a telefonodon marad.
+Nyolc játék egyetlen androidos alkalmazásban: Aknakereső, Pasziánsz, Mahjong, Gem Match, 2048, Sudoku, Szókereső és Nyílvesztő. Magyarul és angolul, reklám, vásárlás és fiók nélkül. A haladásod a telefonodon marad.
 
 **[A legújabb verzió letöltése](https://github.com/Kuhumku/game-box/releases/latest)**
 
