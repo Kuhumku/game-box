@@ -14,9 +14,13 @@ Nine casual games in one Android app: Minesweeper, Solitaire, Mahjong, Gem Match
 2. Open it. Android asks whether your browser may install apps: allow it, then go back and tap Install.
 3. Play Protect may warn that it doesn't know the app, because it isn't from the Play Store.
 
-It needs Android 7 or newer on a 64-bit phone. The app tells you when there's a new version and installs it for you, keeping your progress.
+It needs Android 8 or newer on a 64-bit phone. The app tells you when there's a new version and installs it for you, keeping your progress.
 
 The other two files on the download page, `version.json` and `version.json.sig`, are for the app itself: they let it check that an update is genuine.
+
+## Leaderboards
+
+You can compare results with family and friends, but only if you say yes in the app, and new players have to be accepted first. Your nickname, avatar and results are then stored online. You can switch this off or delete everything any time in the app's settings.
 
 ## Magyarul
 
@@ -28,4 +32,6 @@ Kilenc játék egyetlen androidos alkalmazásban: Aknakereső, Pasziánsz, Mahjo
 2. Nyisd meg a fájlt. Az Android megkérdezi, hogy a böngésző telepíthet-e alkalmazásokat: engedélyezd, majd lépj vissza, és koppints a Telepítés gombra.
 3. A Play Protect figyelmeztethet, hogy nem ismeri az alkalmazást, mert nem a Play Áruházból való.
 
-Legalább Android 7 és 64 bites telefon kell hozzá. Az alkalmazás szól, ha van új verzió, és a haladásodat megtartva telepíti.
+Legalább Android 8 és 64 bites telefon kell hozzá. Az alkalmazás szól, ha van új verzió, és a haladásodat megtartva telepíti.
+
+**Ranglista:** összemérheted az eredményeidet a családdal és a barátokkal, de csak akkor, ha az alkalmazásban igent mondasz rá, és az új játékosokat előbb el kell fogadni. Ilyenkor a beceneved, a képed és az eredményeid az interneten is tárolódnak. A beállításokban bármikor kikapcsolhatod, vagy mindent törölhetsz.
